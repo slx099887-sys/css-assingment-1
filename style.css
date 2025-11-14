@@ -1,0 +1,17 @@
+body {
+    background-color: black;
+}
+
+h1 {
+    text-align: center;
+    letter-spacing: 40px;
+    color: white;
+    background-color: black;
+   height: 40px;
+}
+
+div {
+    width: 300px;
+    background:linear-gradient(60deg,aqua, blue);
+    margin: auto;
+}
